@@ -1,6 +1,6 @@
 {
-  "last_updated": "26 Nov 2026, 03:05 PM IST",
-  "fx_rate": 92.44,
+  "last_updated": "27 Nov 2026, 03:12 PM IST",
+  "fx_rate": 92.96,
   "prices": {
     "uco": {
       "usd": 1101.18,
@@ -31,18 +31,18 @@
       "chg1y": 12.75
     },
     "gasoil": {
-      "usd": 1145.21,
-      "chg1d": -1.15,
-      "chg1w": -7.37,
-      "chg1m": -23.99,
-      "chg1y": 57.39
+      "usd": 1153.98,
+      "chg1d": -0.39,
+      "chg1w": -6.67,
+      "chg1m": -23.41,
+      "chg1y": 58.59
     },
     "brent": {
-      "usd": 658.6,
-      "chg1d": -5.03,
-      "chg1w": -2.32,
-      "chg1m": -22.09,
-      "chg1y": 42.33
+      "usd": 677.0,
+      "chg1d": -2.38,
+      "chg1w": 0.41,
+      "chg1m": -19.91,
+      "chg1y": 46.3
     },
     "cbot": {
       "usd": 1280.44,
